@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>XML Structure | PageTurner</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>PageTurner<small>XML BOOK COLLECTION</small></span></a><nav><a href="index.html">Home</a><a href="catalogue.html">Catalogue</a><a class="active" href="structure.html">XML Structure</a></nav></header>
+<main class="page-main"><div class="page-intro"><p class="eyebrow">BEHIND THE COLLECTION</p><h1>How a record is built<span class="period">.</span></h1><p>The books are stored in an XML file. JavaScript reads the file and displays the information on the website.</p></div>
+<div class="info-grid"><section class="info-panel"><p class="eyebrow">01 / ROOT ELEMENT</p><h2>The collection</h2><p>The <code>&lt;books&gt;</code> element is the single root element. It contains multiple <code>&lt;book&gt;</code> records.</p></section><section class="info-panel"><p class="eyebrow">02 / UNIQUE IDENTIFIER</p><h2>Each book has an ID</h2><p>Every <code>&lt;book&gt;</code> has a unique <code>id</code> attribute, such as <code>B001</code>. The ID helps identify a record.</p></section></div>
+<section class="code-panel"><div class="code-panel-head"><span>books.xml</span><span class="code-dot">● XML EXAMPLE</span></div><pre><code>&lt;books&gt;
+  &lt;book id="B001"&gt;
+    &lt;title&gt;The Alchemist&lt;/title&gt;
+    &lt;author&gt;Paulo Coelho&lt;/author&gt;
+    &lt;publisher&gt;HarperOne&lt;/publisher&gt;
+    &lt;year&gt;1988&lt;/year&gt;
+    &lt;category&gt;Fiction&lt;/category&gt;
+    &lt;language&gt;English&lt;/language&gt;
+    &lt;description&gt;A journey of self-discovery.&lt;/description&gt;
+    &lt;genre&gt;Philosophical fiction&lt;/genre&gt;
+    &lt;themes&gt;Dreams, courage and personal growth&lt;/themes&gt;
+    &lt;characters&gt;Santiago and the Alchemist&lt;/characters&gt;
+    &lt;reading_note&gt;A reflective story for curious readers.&lt;/reading_note&gt;
+  &lt;/book&gt;
+&lt;/books&gt;</code></pre></section>
+<section class="rules-section"><p class="eyebrow">03 / DATA RULES</p><h2>Rules for valid book information</h2><ul class="rules-list"><li><strong>Unique ID:</strong> Every book must have a different ID.</li><li><strong>Required fields:</strong> Title, author, publisher, year, category and language must be present.</li><li><strong>Valid year:</strong> Publication year must be a four-digit number.</li><li><strong>One root:</strong> The XML document must have exactly one root element, <code>&lt;books&gt;</code>.</li><li><strong>Proper nesting:</strong> Every opening tag must have a matching closing tag in the correct order.</li><li><strong>Descriptions:</strong> A description can be included to provide extra information about a book.</li></ul></section>
+<div class="info-note"><strong>How the website works</strong><p>The browser loads <code>books.xml</code>. JavaScript uses <code>fetch()</code> to read the XML, parses it with <code>DOMParser</code>, and inserts the book information into the HTML page.</p></div>
+</main><footer><span>© 2026 PageTurner · XML Book Records</span><span>This website displays a sample collection for academic purposes.</span></footer></body></html>
